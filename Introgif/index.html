@@ -112,36 +112,44 @@
     </div>
   </div>
   <script>
-    const typewriterElement = document.getElementById("typewriter");
-    const typewriterContainer = document.getElementById("typewriter-container");
-    let jsonString = ""; // To store formatted JSON as a string
-    let currentCharIndex = 0;
+  const typewriterElement = document.getElementById("typewriter");
+  const typewriterContainer = document.getElementById("typewriter-container");
+  let jsonString = "";
+  let currentCharIndex = 0;
 
-    // Fetch JSON data
-    fetch("data.json")
-      .then(response => response.json())
-      .then(data => {
-        jsonString = JSON.stringify(data, null, 2); // Pretty-print JSON with indents
-        typeJSON(); // Start the typewriter effect
-      })
-      .catch(error => console.error("Error loading JSON:", error));
+  fetch("data.json")
+    .then(response => response.json())
+    .then(data => {
+      jsonString = JSON.stringify(data, null, 2);
+      startTyping();
+    })
+    .catch(error => console.error("Error loading JSON:", error));
 
-    function typeJSON() {
-      if (currentCharIndex < jsonString.length) {
-        const char = jsonString[currentCharIndex];
-        
-        // Add the next character to the console
-        typewriterElement.textContent += char;
-        currentCharIndex++;
+  function startTyping() {
+    // Reset state
+    currentCharIndex = 0;
+    typewriterElement.textContent = "";
 
-        // Auto-scroll to the bottom
-        typewriterContainer.scrollTop = typewriterContainer.scrollHeight;
+    typeJSON();
+  }
 
-        setTimeout(typeJSON, 25); // Typing speed
-      } else {
-        console.log("Finished typing JSON!");
-      }
+  function typeJSON() {
+    if (currentCharIndex < jsonString.length) {
+      const char = jsonString[currentCharIndex];
+      typewriterElement.textContent += char;
+      currentCharIndex++;
+
+      typewriterContainer.scrollTop = typewriterContainer.scrollHeight;
+
+      setTimeout(typeJSON, 25);
+    } else {
+      console.log("Finished typing JSON!");
+
+      // ⏱ Wait 2 seconds, then restart
+      setTimeout(startTyping, 2000);
     }
-  </script>
+  }
+</script>
+
 </body>
 </html>

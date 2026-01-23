@@ -4,12 +4,17 @@
     "email": "alipourgheisari@gmail.com",
     "linkedin": "https://linkedin.com/in/ali-pourgheisari",
     "github": "https://github.com/Ali-Pourgheisari",
-    "location": "Isfahan, Iran"
+    "location": "Hamburg, Germany"
   },
   "education": [
     {
+      "degree": "Master's in Intelligent Adaptive Systems",
+      "institution": "University of Hamburg, Germany",
+      "focus": ["Computer Vision", "Machine Learning", "Autonomous Systems"]
+    },
+    {
       "degree": "Bachelor's in Computer Engineering",
-      "institution": "University of Isfahan",
+      "institution": "University of Isfahan, Iran",
       "focus": ["Artificial Intelligence", "Software Engineering"]
     }
   ],
@@ -33,9 +38,10 @@
   "interests": [
     "Computer Vision",
     "Augmented Reality",
-    "Quantum Computing",
+    "AI",
     "Autonomous Systems",
     "Decision-Making Systems",
+    "Software Development",
     "Competitive Programming"
   ]
 }
