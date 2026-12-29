@@ -1,47 +1,7 @@
 {
   "name": "Ali Pourgheisari",
-  "contact": {
-    "email": "alipourgheisari@gmail.com",
-    "linkedin": "https://linkedin.com/in/ali-pourgheisari",
-    "github": "https://github.com/Ali-Pourgheisari",
-    "location": "Hamburg, Germany"
-  },
-  "education": [
-    {
-      "degree": "Master's in Intelligent Adaptive Systems",
-      "institution": "University of Hamburg, Germany",
-      "focus": ["Computer Vision", "Machine Learning", "Autonomous Systems"]
-    },
-    {
-      "degree": "Bachelor's in Computer Engineering",
-      "institution": "University of Isfahan, Iran",
-      "focus": ["Artificial Intelligence", "Software Engineering"]
-    }
-  ],
-  "skills": {
-    "programming_languages": ["Python", "C#", "C++", "SQL"],
-    "ml_frameworks_tools": ["OpenCV", "PyTorch", "Scikit-learn", "Pandas", "Matplotlib"],
-    "software_development": ["ASP.NET Core", "PyQt", "SQL Server", "Git", "HTML & CSS"],
-    "knowledge": [
-      "Digital Image Processing",
-      "Computer Vision",
-      "Machine Learning",
-      "Deep Learning",
-      "Object-Oriented Programming",
-      "Data Structures and Algorithms",
-      "Compiler Design",
-      "Operating Systems",
-      "Database Management Systems",
-      "Software Engineering"
-    ]
-  },
-  "interests": [
-    "Computer Vision",
-    "Augmented Reality",
-    "AI",
-    "Autonomous Systems",
-    "Decision-Making Systems",
-    "Software Development",
-    "Competitive Programming"
-  ]
+  "education": "M.Sc. Intelligent Adaptive Systems",
+  "university": "Universität Hamburg",
+  "focus": "AI engineering, ML, robotics",
+  "building": "Agents, RAG, intelligent systems"
 }
